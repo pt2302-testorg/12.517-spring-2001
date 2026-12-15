@@ -3,6 +3,7 @@ content_type: page
 description: This syllabus section provides the course description and information
   on meeting times, prerequisites, expectations, and grading.
 learning_resource_types: []
+license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: CourseSection
 title: Syllabus
 uid: 8f9fef20-8a53-c3e2-9ecc-3fd12c1784e1

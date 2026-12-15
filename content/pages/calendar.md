@@ -2,6 +2,7 @@
 content_type: page
 description: This section provides the schedule of course topics.
 learning_resource_types: []
+license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: CourseSection
 title: Calendar
 uid: 54543d0a-3f36-8313-a173-5cb986f336cc

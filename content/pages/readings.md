@@ -4,6 +4,7 @@ description: This section provides the list of readings assigned for each sessio
   of the course.
 learning_resource_types:
 - Readings
+license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: CourseSection
 title: Readings
 uid: 6b1f3ce2-4164-8db1-e07c-373cf4aa92ea
@@ -79,7 +80,7 @@ Supplemental Information Ecological Experiments
 {{< tdopen >}}
 
 
-Gause, G. F. "The Struggle for Existence." Baltimore, MD: Williams and Wilkins, 1934a. ([Full text](https://archive.org/stream/struggleforexist00gauz/struggleforexist00gauz_djvu.txt)).
+Gause, G. F. "The Struggle for Existence." Baltimore, MD: Williams and Wilkins, 1934a. ({{% resource_link "7b34eb2f-cb3e-45bf-9751-5d21db01bb2f" "Full text" %}}).
 
 ———. "Experimental Analysis of Vito Volterra's Mathematical Theory of the Struggle for Existence." _Science_ 79 (1934b): 16-17.
 

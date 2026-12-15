@@ -4,6 +4,7 @@ description: This section provides information on the final assignment for the c
   a formal presentation before the class on recent research.
 learning_resource_types:
 - Assignments
+license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: CourseSection
 title: Assignments
 uid: d298e467-0c9a-1252-a898-41849329e722
